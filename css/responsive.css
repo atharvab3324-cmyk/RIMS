@@ -1,0 +1,223 @@
+/*=========================================================
+                LAPTOP
+=========================================================*/
+
+@media(max-width:1200px){
+
+    .search-box{
+
+        width:280px;
+
+    }
+
+}
+
+/*=========================================================
+                TABLET
+=========================================================*/
+
+@media(max-width:992px){
+
+    .sidebar{
+
+        width:80px;
+
+    }
+
+    .sidebar-logo h2{
+
+        display:none;
+
+    }
+
+    .sidebar-menu a{
+
+        justify-content:center;
+
+        padding:14px;
+
+    }
+
+    .sidebar-menu a span{
+
+        display:none;
+
+    }
+
+    .sidebar-menu i{
+
+        margin:0;
+
+        font-size:20px;
+
+    }
+    .dashboard-kpi{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+.dashboard-charts{
+
+    grid-template-columns:1fr;
+
+}
+.toolbar{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+/*=========================================================
+                MOBILE
+=========================================================*/
+
+@media(max-width:768px){
+
+    .menu-toggle{
+
+        display:flex;
+
+    }
+
+    .sidebar{
+
+        position:fixed;
+
+        top:0;
+
+        left:-260px;
+
+        width:260px;
+
+        height:100vh;
+
+        z-index:999;
+
+        transition:.3s;
+
+    }
+
+    .sidebar.active{
+
+        left:0;
+
+    }
+
+    .main-area{
+
+        width:100%;
+
+    }
+
+    .header{
+
+        padding:15px 20px;
+
+        justify-content:space-between;
+
+    }
+
+    .search-box{
+
+        width:100%;
+
+    }
+
+    .content{
+
+        padding:20px;
+
+    }
+
+    .footer{
+
+        padding:15px 20px;
+
+    }
+
+    .header-left{
+
+    flex:1;
+
+    margin-left:15px;
+
+}
+.dashboard-header{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+}
+
+.dashboard-kpi{
+
+    grid-template-columns:1fr;
+
+}
+.dashboard-charts{
+
+    grid-template-columns:1fr;
+
+}
+.inventory-page-header{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+}
+
+.btn-add-ingredient{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+.toolbar{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+/*=========================================================
+                PRINT MODE
+=========================================================*/
+
+@media print{
+
+    .sidebar,
+    .header,
+    .toolbar,
+    .footer,
+    .btn-add-ingredient{
+
+        display:none !important;
+
+    }
+
+    .main-area{
+
+        margin:0;
+
+        width:100%;
+
+    }
+
+    .inventory-table-card{
+
+        box-shadow:none;
+
+        border:none;
+
+    }
+
+}

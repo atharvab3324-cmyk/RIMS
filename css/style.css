@@ -1,0 +1,111 @@
+/*=========================================================
+                    GOOGLE FONTS
+=========================================================*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap');
+
+/*=========================================================
+                    ROOT VARIABLES
+=========================================================*/
+:root{
+
+    /* Primary Colors */
+    --primary:#2563EB;
+    --primary-hover:#1D4ED8;
+
+    /* Status Colors */
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+    /* Layout */
+    --sidebar-bg:#0F172A;
+    --header-bg:#FFFFFF;
+    --page-bg:#F8FAFC;
+    --card-bg:#FFFFFF;
+
+    /* Text */
+    --text-dark:#1E293B;
+    --text-light:#64748B;
+
+    /* Border */
+    --border:#E2E8F0;
+
+    /* Shadow */
+    --shadow:0 6px 20px rgba(15,23,42,.08);
+
+    /* Radius */
+    --radius:14px;
+
+    /* Transition */
+    --transition:.3s ease;
+
+    /* Sidebar */
+    --sidebar-width:260px;
+
+    /* Header */
+    --header-height:70px;
+
+}
+
+/*=========================================================
+                    RESET
+=========================================================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+    background:var(--page-bg);
+    color:var(--text-dark);
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+img{
+
+    max-width:100%;
+    display:block;
+
+}
+
+button{
+
+    border:none;
+    outline:none;
+    cursor:pointer;
+    font-family:inherit;
+
+}
+
+input,
+select,
+textarea{
+
+    outline:none;
+    font-family:inherit;
+
+}

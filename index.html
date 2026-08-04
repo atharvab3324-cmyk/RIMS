@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant Inventory Management System</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Mobile Sidebar Overlay -->
+
+<div class="sidebar-overlay"></div>
+
+    <!-- ==========================================
+                    APP LAYOUT
+    =========================================== -->
+
+    <div class="app-layout">
+
+        <!-- Sidebar -->
+        <!-- ==========================================
+                SIDEBAR
+========================================== -->
+
+ <aside class="sidebar">
+
+    <div class="sidebar-logo">
+
+        <i class="bi bi-shop"></i>
+
+        <h2>RIMS</h2>
+
+    </div>
+
+    <ul class="sidebar-menu">
+
+        <li>
+            <a href="index.html" class="active">
+                <i class="bi bi-grid-fill"></i>
+                <span>Dashboard</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="inventory.html">
+                <i class="bi bi-box-seam"></i>
+                <span>Inventory</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="categories.html">
+                <i class="bi bi-tags"></i>
+                <span>Categories</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="suppliers.html">
+                <i class="bi bi-truck"></i>
+                <span>Suppliers</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="stock-in.html">
+                <i class="bi bi-box-arrow-in-down"></i>
+                <span>Stock In</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="kitchen.html">
+                <i class="bi bi-egg-fried"></i>
+                <span>Kitchen Usage</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="wastage.html">
+                <i class="bi bi-trash3"></i>
+                <span>Wastage</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="reports.html">
+                <i class="bi bi-bar-chart"></i>
+                <span>Reports</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="bi bi-gear"></i>
+                <span>Settings</span>
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+        
+
+        <!-- Main Area -->
+        <div class="main-area">
+
+            <!-- Header -->
+            <!-- ==========================================
+                HEADER
+========================================== -->
+
+<header class="header">
+    <button class="menu-toggle">
+
+    <i class="bi bi-list"></i>
+
+</button>
+
+    <div class="header-left">
+
+        <div class="search-box">
+
+            <i class="bi bi-search"></i>
+
+            <input type="text" placeholder="Search ingredient, supplier...">
+
+        </div>
+
+    </div>
+
+    <div class="header-right">
+
+        <button class="header-btn">
+
+            <i class="bi bi-bell"></i>
+
+            <span class="badge-dot"></span>
+
+        </button>
+
+        <div class="user-profile">
+
+            <div class="user-avatar">
+
+                <i class="bi bi-person-fill"></i>
+
+            </div>
+
+            <div class="user-info">
+
+                <h6>Admin</h6>
+
+                <small>Restaurant Manager</small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+            
+
+            <!-- Content -->
+            <main class="content">
+
+                <!--=========================================
+            DASHBOARD HEADER
+==========================================-->
+
+<section class="dashboard-header">
+
+    <div class="dashboard-title">
+
+        <h2>Dashboard</h2>
+
+        <p>
+
+            Welcome back, Admin 👋
+
+            Manage your restaurant inventory efficiently.
+
+        </p>
+
+    </div>
+
+    <div class="dashboard-date">
+
+        <i class="bi bi-calendar-event"></i>
+
+        <span id="currentDate">
+
+            03 Aug 2026
+
+        </span>
+
+    </div>
+
+</section>
+
+   <!--=========================================
+            DASHBOARD KPI
+==========================================-->
+
+<section class="dashboard-kpi">
+
+    <div class="kpi-card">
+
+        <div class="kpi-icon inventory">
+
+            <i class="bi bi-box-seam"></i>
+
+        </div>
+
+        <div class="kpi-content">
+
+            <h3>328</h3>
+
+            <p>Total Inventory</p>
+
+        </div>
+
+    </div>
+
+    <div class="kpi-card">
+
+        <div class="kpi-icon warning-card">
+
+            <i class="bi bi-exclamation-triangle"></i>
+
+        </div>
+
+        <div class="kpi-content">
+
+            <h3>12</h3>
+
+            <p>Low Stock</p>
+
+        </div>
+
+    </div>
+
+    <div class="kpi-card">
+
+        <div class="kpi-icon supplier">
+
+            <i class="bi bi-truck"></i>
+
+        </div>
+
+        <div class="kpi-content">
+
+            <h3>15</h3>
+
+            <p>Suppliers</p>
+
+        </div>
+
+    </div>
+
+    <div class="kpi-card">
+
+        <div class="kpi-icon danger-card">
+
+            <i class="bi bi-trash3"></i>
+
+        </div>
+
+        <div class="kpi-content">
+
+            <h3>03</h3>
+
+            <p>Today's Wastage</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+            DASHBOARD CHARTS
+==========================================-->
+
+<section class="dashboard-charts">
+
+    <div class="chart-card">
+
+        <div class="card-header">
+
+            <h5>Inventory Overview</h5>
+
+        </div>
+
+        <div id="inventoryChart"></div>
+
+    </div>
+
+    <div class="chart-card">
+
+        <div class="card-header">
+
+            <h5>Stock Status</h5>
+
+        </div>
+
+        <div id="stockChart"></div>
+
+    </div>
+
+</section>
+<!--=========================================
+            LOW STOCK TABLE
+==========================================-->
+
+<section class="table-card">
+
+    <div class="card-header">
+
+        <h5>Low Stock Ingredients</h5>
+
+        <button class="btn-view">
+
+            View All
+
+        </button>
+
+    </div>
+
+    <div class="table-responsive">
+
+        <table class="table inventory-table align-middle">
+
+            <thead>
+
+                <tr>
+
+                    <th>Ingredient</th>
+
+                    <th>Category</th>
+
+                    <th>Stock</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>Tomato</td>
+
+                    <td>Vegetables</td>
+
+                    <td>2 Kg</td>
+
+                    <td>
+                        <span class="status-badge warning">
+                            Low
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <button class="action-btn">
+
+                            Restock
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Cheese</td>
+
+                    <td>Dairy</td>
+
+                    <td>1 Kg</td>
+
+                    <td>
+                        <span class="status-badge danger">
+                            Critical
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <button class="action-btn">
+
+                            Restock
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Coffee Beans</td>
+
+                    <td>Beverages</td>
+
+                    <td>0.5 Kg</td>
+
+                    <td>
+                        <span class="status-badge danger">
+                            Critical
+                        </span>
+                    </td>
+
+                    <td>
+
+                        <button class="action-btn">
+
+                            Restock
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+<!--=========================================
+            RECENT ACTIVITIES
+==========================================-->
+
+<section class="activity-card">
+
+    <div class="card-header">
+
+        <h5>Recent Activities</h5>
+
+    </div>
+
+    <div class="activity-list">
+
+        <div class="activity-item">
+
+            <div class="activity-icon success">
+
+                <i class="bi bi-check-circle-fill"></i>
+
+            </div>
+
+            <div class="activity-content">
+
+                <h6>Tomato Stock Updated</h6>
+
+                <p>+25 Kg received from Fresh Farms Supplier.</p>
+
+            </div>
+
+            <span class="activity-time">09:15 AM</span>
+
+        </div>
+
+        <div class="activity-item">
+
+            <div class="activity-icon primary">
+
+                <i class="bi bi-truck"></i>
+
+            </div>
+
+            <div class="activity-content">
+
+                <h6>New Supplier Added</h6>
+
+                <p>Green Valley Foods has been added.</p>
+
+            </div>
+
+            <span class="activity-time">10:30 AM</span>
+
+        </div>
+
+        <div class="activity-item">
+
+            <div class="activity-icon warning">
+
+                <i class="bi bi-egg-fried"></i>
+
+            </div>
+
+            <div class="activity-content">
+
+                <h6>Kitchen Consumption</h6>
+
+                <p>5 Kg Cheese used for today's orders.</p>
+
+            </div>
+
+            <span class="activity-time">11:45 AM</span>
+
+        </div>
+
+        <div class="activity-item">
+
+            <div class="activity-icon danger">
+
+                <i class="bi bi-trash3-fill"></i>
+
+            </div>
+
+            <div class="activity-content">
+
+                <h6>Milk Discarded</h6>
+
+                <p>2 Litres expired and marked as wastage.</p>
+
+            </div>
+
+            <span class="activity-time">12:20 PM</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+            </main>
+
+            <!-- Footer -->
+            <!-- ==========================================
+                FOOTER
+========================================== -->
+
+<footer class="footer">
+
+    <div class="footer-left">
+
+        © 2026 cafe11:11 Inventory Management System
+
+    </div>
+
+    <div class="footer-right">
+
+        Version 1.0.0
+
+    </div>
+
+</footer>
+
+            
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+     <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
+
+
+
+
